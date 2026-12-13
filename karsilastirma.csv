@@ -1,0 +1,4 @@
+Model,mAP50,mAP50-95,Precision,Recall,Caries mAP50,Deep Caries mAP50,Süre (ms/görüntü)
+YOLOv8s,0.478,0.341,0.508,0.439,0.469,0.487,15.0
+YOLO26s,0.493,0.345,0.452,0.484,0.467,0.518,15.1
+RT-DETR-l,0.551,0.386,0.437,0.629,0.524,0.578,88.0
