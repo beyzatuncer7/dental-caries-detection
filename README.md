@@ -5,7 +5,7 @@ Panoramik diş röntgenlerinde **çürük (Caries)** ve **derin çürük (Deep C
 - Tespit edilen dişlerde çürük bölgesini klasik görüntü işleme ile **renklendirme**
 - Gradio ile web demosu
 
-> Görüntü İşleme dersi projesi · Kasım 2026
+> Bitirme projesi · Görüntü İşleme dersi çalışması olarak başladı · Kasım 2026
 > Model karşılaştırması eklendi · Aralık 2026
 
 ![Model karşılaştırması](images/karsilastirma_gorsel.png)
